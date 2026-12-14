@@ -12,6 +12,10 @@
     "tailwindcss": "^3.3.3",
     "web-vitals": "^2.1.4"
   },
+  "overrides": {
+    "cross-spawn": "^6.0.10",
+    "node-forge": "^1.4.1"
+  },
   "scripts": {
     "start": "react-scripts --openssl-legacy-provider start",
     "build": "react-scripts --openssl-legacy-provider build"
